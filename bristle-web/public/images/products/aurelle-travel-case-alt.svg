@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="840" viewBox="0 0 420 420" role="img" aria-label="Travel Brush Case">
+  <rect width="420" height="420" fill="#F7F8F4"/>
+  <circle cx="210" cy="196" r="118" fill="#B9DCD0" opacity="0.55"/>
+  <rect x="198" y="56" width="24" height="132" rx="12" fill="#B9DCD0"/><rect x="188" y="176" width="44" height="78" rx="16" fill="#123D35"/>
+  <text x="210" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#123D35">Travel Brush Case</text>
+  <text x="210" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#123D35" opacity="0.75">Alternate view · Demo</text>
+</svg>

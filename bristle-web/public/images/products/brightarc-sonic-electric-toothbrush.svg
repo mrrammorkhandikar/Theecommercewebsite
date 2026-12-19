@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="840" viewBox="0 0 420 420" role="img" aria-label="Sonic Electric Brush">
+  <rect width="420" height="420" fill="#F4F8F9"/>
+  <circle cx="210" cy="196" r="118" fill="#C9DDE3" opacity="0.55"/>
+  <rect x="196" y="58" width="28" height="86" rx="12" fill="#C9DDE3"/><rect x="184" y="136" width="52" height="118" rx="20" fill="#163F4A"/>
+  <text x="210" y="352" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#163F4A">Sonic Electric Brush</text>
+  <text x="210" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#163F4A" opacity="0.75">Brightarc · Demo image</text>
+</svg>
