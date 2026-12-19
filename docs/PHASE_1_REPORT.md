@@ -4,7 +4,7 @@
 
 Phase 1 frontend development is complete. The application is a demonstration storefront only. No backend, payment gateway, real authentication, or Vercel deployment was started.
 
-The Next.js project lives in `bristle-web` because the workspace folder name contains capital letters that `create-next-app` rejected.
+The Next.js project now lives at the repository root so Vercel can import and deploy it with the default settings. It was originally nested in `bristle-web` because the workspace folder name contains capital letters that `create-next-app` rejected.
 
 ## Technologies
 
@@ -21,32 +21,29 @@ The Next.js project lives in `bristle-web` because the workspace folder name con
 ## Folder structure
 
 ```text
-bristle-web/
-  docs/
-  public/images/
-  scripts/generate-placeholders.mjs
-  src/
-    app/
-    components/
-      account/
-      cart/
-      common/
-      home/
-      layout/
-      product/
-      subscription/
-      wholesale/
-    config/
-    data/
-    hooks/
-    services/
-    store/
-    styles/
-    utils/
-  README.md
+docs/
+public/images/
+scripts/generate-placeholders.mjs
+src/
+  app/
+  components/
+    account/
+    cart/
+    common/
+    home/
+    layout/
+    product/
+    subscription/
+    wholesale/
+  config/
+  data/
+  hooks/
+  services/
+  store/
+  styles/
+  utils/
+README.md
 ```
-
-A workspace-level `README.md` points to `bristle-web`.
 
 ## Pages implemented
 
@@ -107,7 +104,6 @@ Also implemented: loading, error, and 404 states, plus `robots.txt`.
 ## Local run
 
 ```bash
-cd bristle-web
 npm install
 npm run dev
 ```
@@ -122,11 +118,11 @@ npm run start
 
 ## Vercel readiness
 
-The production build succeeds. The app has no hardcoded localhost URLs, no required environment variables, local image assets, and a standard `.gitignore`. Deployment was not performed in this phase.
+The production build succeeds. The app lives at the repository root, has no hardcoded localhost URLs, no required environment variables, local image assets, and a root `.gitignore`. Vercel can import the GitHub repository with the Next.js preset and default build settings. Deployment itself was not performed in this phase.
 
 ## Decisions made without explicit guidance
 
-- Nested the app in `bristle-web` after the capitalized workspace name blocked scaffolding
+- Nested the app in `bristle-web` after the capitalized workspace name blocked scaffolding, then moved it to the repository root for Vercel
 - Used fictional demonstration brands instead of real commercial brands
 - Generated local SVG placeholders rather than external image URLs
 - Set free shipping at ₹799, standard shipping at ₹49, and express shipping at ₹99
